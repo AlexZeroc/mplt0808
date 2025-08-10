@@ -1,0 +1,4 @@
+.map_modal {
+  z-index: 100000 !important;
+  position: fixed !important;
+}
